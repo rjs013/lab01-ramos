@@ -1,0 +1,12 @@
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+language = input("Enter your favorite programming language: ")
+
+print()
+print("=" * 34)
+print(f"{'PROFILE CARD':^34}")
+print("=" * 34)
+print(f"  Name     : {name}")
+print(f"  Age      : {age}")
+print(f"  Language : {language}")
+print("=" * 34)
